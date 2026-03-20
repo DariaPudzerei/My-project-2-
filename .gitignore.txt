@@ -1,0 +1,9 @@
+Library/
+Temp/
+Logs/
+UserSettings/
+Build/
+Builds/
+*.exe
+*.apk
+.DS_Store
